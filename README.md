@@ -1,13 +1,17 @@
 # Hi, I'm Sandeep Kumar Patel 👋
 
 ### Founder @ [Axon Automations](https://axonautomations.in)
-Building high-integrity HealthTech content systems, clinical-to-commercial translation assets, and intelligent AI workflows for digital health startups and healthcare innovators.
+Building Evidence-led clinical content systems, Medical Research Strategy & Data-Driven Research Systems for HealthTech, healthcare-focused SaaS, and AI workflow solutions for digital health businesses and healthcare innovators.
 
 ---
 
-### 🔬 Clinical & Technical Architecture
+### 🔬 Clinical Science & Technology
 - 🎓 **Academic Base:** BCA (Manipal University Jaipur) | Clinical Nutrition & Public Health (DNHE, DAFE - IGNOU) | ADCA
-- 🧠 **Focus:** Evidence-Backed Medical SEO, Clinical Synthesis (PubMed / NIH), Healthcare AI Workflows
+
+🧬 Primary Focus: Clinical Literature Research, Evidence Synthesis, Medical SEO, Nutraceutical Research & Scientific Communication
+
+⚙️ Technology Focus: Healthcare SaaS, AI-Assisted Research Systems, Information Extraction & Intelligent Workflow Automation
+
 - 🌐 **Company:** [Axon Automations](https://axonautomations.in)
 - 📍 **Location:** Bhopal, India
 
@@ -17,4 +21,4 @@ Building high-integrity HealthTech content systems, clinical-to-commercial trans
 - 🌐 **Website:** [axonautomations.in](https://axonautomations.in)
 - 💼 **LinkedIn:** [Sandeep Kumar Patel](https://www.linkedin.com/in/sandeepkpatel-in)
 - ✍️ **Medium:** [@sandeeppatel_in](https://medium.com/@sandeeppatel_in)
-- 🚀 **Wellfound:** [Sandeep Kumar Patel](https://wellfound.com/u/sandeepkpatel)
+- 🚀 **Wellfound:** [Sandeep Kumar Patel](https://wellfound.com/company/axon-automations-1)
