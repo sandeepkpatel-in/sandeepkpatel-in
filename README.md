@@ -27,6 +27,7 @@ Partnering with **HealthTech, MedTech, Clinical AI, and Nutraceutical** organisa
 ### 🔗 Connect & Verify
 
 - 🌐 **Website:** [axonautomations.in](https://axonautomations.in)
+- 🔍 **Free Live Audit Tool:** [scanner.axonautomations.in](https://scanner.axonautomations.in) *(Real-time HealthTech YMYL, Technical SEO & Regulatory Scanner)*
 - 💼 **LinkedIn:** [Sandeep Kumar Patel](https://www.linkedin.com/in/sandeepkpatel-in)
 - ✍️ **Medium:** [@sandeeppatel_in](https://medium.com/@sandeeppatel_in)
 - ⚡ **X (Twitter):** [@Sandeeppatel_in](https://x.com/Sandeeppatel_in)
